@@ -20,7 +20,7 @@ Persons := [
     IsMaintainer := true,
     FirstNames := "Markus",
     LastName := "Pfeiffer",
-    WWWHome := "http://www.morphism.de/~markusp/",
+    WWWHome := "https://markusp.morphism.de/",
     Email := "markus.pfeiffer@st-andrews.ac.uk",
     PostalAddress := Concatenation(
                "School of Computer Science\n",
